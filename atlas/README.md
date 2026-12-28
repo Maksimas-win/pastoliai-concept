@@ -1,0 +1,4 @@
+# PASTOLIAI — Miesto atlasas / Concept 03
+Separate unofficial concept, not a commerce site. Project context selection, layered artistic isometric illustration, highlighted focus, local enquiry draft with questions for a specialist, TXT download and print/PDF. No network submission, no personal data, no pricing or engineering calculation. Artwork is conceptual, not a technical blueprint. Earlier concepts unchanged.
+Sources: existing official company catalogue / project archive links. Lithuanian native editorial review and physical phones are pending.
+Run `node qa.cjs` with Playwright available, or set PLAYWRIGHT_MODULE to the existing Playwright local path. Optional CHROME_PATH and AXE_PATH. ATLAS_FAST=1 limits widths to 390/1440; ATLAS_LIVE sets an HTTPS target. No new dependencies.
