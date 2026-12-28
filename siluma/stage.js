@@ -83,10 +83,11 @@ window.createStage=function(journey,canvas,chapters){
   if(Math.abs(mx-tx)+Math.abs(my-ty)>.002){mx+=(tx-mx)*k2;my+=(ty-my)*k2;busy=true}
   draw();if(busy)wake()}
  function wake(){if(!raf&&!dead&&!document.hidden){if(performance.now()-last>120)last=performance.now();raf=requestAnimationFrame(tick)}}
- const pt=e=>{const r=canvas.getBoundingClientRect();return[(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height]};
- journey.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;const[x,y]=pt(e);lt={x,y};lens.on=true;tx=(x-.5)*2;ty=(.5-y)*2;wake()});
+ /* before the first picture the canvas is hidden and has no size: ignore the pointer then */
+ const pt=e=>{const r=canvas.getBoundingClientRect();return!r.width||!r.height?null:[(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height]};
+ journey.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;const at=pt(e);if(!at)return;const[x,y]=at;lt={x,y};lens.on=true;tx=(x-.5)*2;ty=(.5-y)*2;wake()});
  journey.addEventListener('pointerleave',()=>{lens.on=false;tx=ty=0;wake()});
- journey.addEventListener('click',e=>{if(e.pointerType==='mouse'||e.target.closest('a,button'))return;const[x,y]=pt(e);if(!lens.a){lens.x=x;lens.y=y}lt={x,y};lens.on=true;wake()});
+ journey.addEventListener('click',e=>{if(e.pointerType==='mouse'||e.target.closest('a,button'))return;const at=pt(e);if(!at)return;const[x,y]=at;if(!lens.a){lens.x=x;lens.y=y}lt={x,y};lens.on=true;wake()});
  addEventListener('scroll',wake,{passive:true});addEventListener('resize',wake);document.addEventListener('visibilitychange',wake);
  canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();dead=true;document.documentElement.classList.remove('gl')});
  lens.on=true;
