@@ -1,0 +1,4 @@
+qa-*.png
+qa-results.json
+qa-visual.cjs
+node_modules/
