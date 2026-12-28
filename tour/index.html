@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="PASTOLIAI Studio — neoficiali interaktyvi dizaino koncepcija, įrangos erdvės ir projekto užklausos demonstracija.">
+<meta name="theme-color" content="#111a20">
+<title>PASTOLIAI / STUDIO 02 — Nuo ryto iki stogo</title>
+<link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+<link rel="stylesheet" href="style.css">
+<script src="model.js" defer></script>
+<script src="engine.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Pereiti prie turinio</a>
+<div class="topline"><span><i></i> NEOFICIALI SVETAINĖ · KONCEPCIJA 02</span><a href="../">Koncepcija 01 <span aria-hidden="true">↗</span></a></div>
+<header class="header">
+  <a class="wordmark" href="#main"><svg viewBox="0 0 42 42" width="36" height="36" aria-hidden="true"><path d="M5 36V6h29v30M5 16h29M5 25h29M5 36 34 6M5 6l29 30" fill="none" stroke="currentColor" stroke-width="2.8"/><path d="M36 6h5v5h-5z" fill="#dbfb56"/></svg><span>PASTOLIAI<span class="brand-period">.</span><small>STUDIO <span>02</span></small></span></a>
+  <nav aria-label="Pagrindinė navigacija"><a href="#turai">3D galerija</a><a href="#paslaugos">Paslaugos</a><a href="#projektai">Projektai</a></nav>
+  <a class="nav-cta" href="#uzklausa">Sudaryti užklausą <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="headline">
+  <div class="hero-copy">
+    <div class="hero-index"><span class="index-mark">P/02</span><span>NUO RYTO IKI STOGO<br><b>Virtuali statybų įrangos galerija</b></span></div>
+    <h1 id="headline">Pastoliai<br><em>iš arti<span>.</span></em></h1>
+    <p class="intro">Nuoma, pardavimas ir montavimas vienoje interaktyvioje 3D erdvėje. Nuo ryto šviesos iki vakaro šešėlių.</p>
+    <div class="hero-actions"><a class="button primary" href="#uzklausa">Planuoti projektą <span aria-hidden="true">↗</span></a><a class="plainlink" href="#turai">Pradėti turą <span aria-hidden="true">↓</span></a></div>
+    <div class="hero-footer"><div class="tour-line"><span></span><i></i><i></i><i></i></div><p>Penkios įrangos formos · keturi dienos tarpsniai<br><span>Pasirinkite, pasukite, atraskite.</span></p></div>
+  </div>
+  <section class="showroom" aria-labelledby="showroom-title" id="turai">
+    <div class="stage-head">
+      <div><span class="mono light-label"><i></i> INTERAKTYVI 3D EKSPOZICIJA</span><h2 id="showroom-title">Fasadų erdvė</h2></div>
+      <span class="stage-number"><b id="scene-index">01</b><span>/05</span></span>
+    </div>
+    <div class="canvas-wrap">
+      <span class="corner tl" aria-hidden="true"></span><span class="corner tr" aria-hidden="true"></span><span class="corner bl" aria-hidden="true"></span><span class="corner br" aria-hidden="true"></span>
+      <div class="stage-decoration" aria-hidden="true"><span>STUDIO / VIEW</span><span>+&nbsp; &nbsp; +&nbsp; &nbsp; +</span></div>
+      <div class="canvas-fallback" id="fallback"><svg viewBox="0 0 400 320" role="img" aria-label="Stilizuota erdvinė pastolių iliustracija"><g fill="none" stroke="#a9bfc4" stroke-width="3" stroke-linejoin="round"><path d="M55 260V78h192v182H55L112 292H304V110l-57-32M112 292V110l-57-32M112 110h192M55 138h192l57 32H112M55 198h192l57 32H112M119 78v182M183 78v182M176 110v182M240 110v182M55 78l64 60m0-60l64 60m0-60l64 60M55 138l64 60m0-60l64 60m0-60l64 60M55 198l64 62m0-62l64 62m0-62l64 62"/></g><path d="M55 78h192l57 32" fill="none" stroke="#dbfb56" stroke-width="4"/></svg></div>
+      <canvas id="webgl-model" aria-hidden="true" hidden></canvas><canvas id="model" aria-hidden="true" hidden></canvas>
+      <div class="stage-controls" id="stage-controls" hidden role="group" aria-label="3D modelio valdymas">
+        <button id="rotate-left" type="button" aria-label="Pasukti į kairę"><span aria-hidden="true">↶</span></button>
+        <span class="control-hint">TEMPKITE / PASUKITE</span>
+        <button id="rotate-right" type="button" aria-label="Pasukti į dešinę"><span aria-hidden="true">↷</span></button>
+        <button id="reset-view" type="button" class="reset-view" aria-label="Atkurti pradinį vaizdą"><span aria-hidden="true">⟳</span></button>
+      </div>
+      <p class="stage-disclaimer">Meninė 3D vizualizacija · ne techninis brėžinys</p>
+    </div>
+    <div class="scene-description" aria-live="polite"><div><p class="mono" id="scene-category">01 / FASADINIAI PASTOLIAI</p><p id="scene-copy">Susipažinkite su fasadų darbams skirta įrangos kategorija.</p></div><a id="scene-pick" class="scene-link" href="#uzklausa" data-equipment="Fasadiniai pastoliai">Įtraukti į užklausą <span aria-hidden="true">↗</span></a></div>
+    <div class="time-tabs" id="time-tabs" role="group" aria-label="Dienos metas" hidden><span>Šviesa</span><button type="button" data-day="rytas" aria-pressed="true">Rytas</button><button type="button" data-day="vidurdienis" aria-pressed="false">Vidurdienis</button><button type="button" data-day="popiete" aria-pressed="false">Popietė</button><button type="button" data-day="vakaras" aria-pressed="false">Vakaras</button></div>
+    <div class="scene-tabs" id="scene-tabs" role="group" aria-label="Pasirinkite virtualią erdvę" hidden>
+      <button type="button" data-scene="0" aria-pressed="true"><span>01</span><strong>Fasadas</strong><small>RENOVACIJA</small></button>
+      <button type="button" data-scene="1" aria-pressed="false"><span>02</span><strong>Moduliai</strong><small>ERDVĖ</small></button>
+      <button type="button" data-scene="2" aria-pressed="false"><span>03</span><strong>Bokšteliai</strong><small>AUKŠTIS</small></button>
+      <button type="button" data-scene="3" aria-pressed="false"><span>04</span><strong>Klojiniai</strong><small>FORMOS</small></button>
+      <button type="button" data-scene="4" aria-pressed="false"><span>05</span><strong>Dalys</strong><small>ĮRANGA</small></button>
+    </div>
+    <noscript><p class="noscript-note">Interaktyvią ekspoziciją įjungsite įgalinę JavaScript. Įrangos kategorijas ir paslaugas rasite toliau.</p></noscript>
+  </section>
+</section>
+<section class="service-section" id="paslaugos" aria-labelledby="service-title">
+  <div class="section-kicker"><span>01 / SPRENDIMAI</span><span>NUO POREIKIO IKI PROJEKTO</span></div>
+  <div class="service-heading"><h2 id="service-title">Ne vien įranga.<br><em>Visas kelias.</em></h2><p>Pasirinkite, ko reikia jūsų objektui. Nuo fasado remonto iki modulinės įrangos ir montavimo darbų.</p></div>
+  <div class="service-lines">
+    <article><span class="service-num">01</span><div class="service-icon" aria-hidden="true"><svg viewBox="0 0 80 80"><path d="M9 65V16h48v49H9l15 10h48V28l-15-12M24 75V28l-15-12M24 28h48M9 40h48l15 12H24" /></svg></div><div><h3>Nuoma</h3><p>Pastoliai ir įranga laikiniesiems statybos ir remonto darbams.</p></div><a class="service-action pick" data-service="Nuoma" href="#uzklausa" aria-label="Planuoti pastolių nuomą">Planuoti <span aria-hidden="true">↗</span></a></article>
+    <article><span class="service-num">02</span><div class="service-icon" aria-hidden="true"><svg viewBox="0 0 80 80"><path d="M14 60 40 14l26 46H14ZM40 14v46M14 60l26-17 26 17M40 43V14M25 42h30"/></svg></div><div><h3>Pardavimas</h3><p>Fasadiniai ir moduliniai pastoliai, bokšteliai, klojiniai bei jų dalys.</p></div><a class="service-action pick" data-service="Pardavimas" href="#uzklausa" aria-label="Pasirinkti įrangos pirkimą">Pasirinkti <span aria-hidden="true">↗</span></a></article>
+    <article><span class="service-num">03</span><div class="service-icon" aria-hidden="true"><svg viewBox="0 0 80 80"><path d="M16 65V15h48v50M16 32h48M16 49h48M16 15l48 50M64 15 16 65M40 15v50"/></svg></div><div><h3>Montavimas</h3><p>Montavimo ir išmontavimo darbai, aptariami pagal objekto sąlygas.</p></div><a class="service-action pick" data-service="Montavimas" href="#uzklausa" aria-label="Aptarti montavimą">Aptarti <span aria-hidden="true">↗</span></a></article>
+  </div>
+  <div class="equipment-note"><p><b>Dar neapsisprendėte?</b> Pagrindinės įrangos kategorijos: fasadiniai ir moduliniai pastoliai, mobilūs bokšteliai, klojiniai, universalios dalys. Komplektaciją ir kainą derinkite su specialistais.</p><a class="plainlink" href="https://esbaltic.lt/" target="_blank" rel="noopener noreferrer">Oficialus katalogas <span aria-hidden="true">↗</span><span class="sr-only"> (atsidaro naujame lange)</span></a></div>
+</section>
+<section id="projektai" class="archive" aria-labelledby="archive-title">
+  <div class="archive-visual"><img src="../assets/hero.jpg" alt="" width="1672" height="941" loading="lazy"><div><span>02 / ARCHYVAS</span><b>Forma.<br>Struktūra.<br><em>Erdvė.</em></b><small>DI koncepcijos iliustracija · ne įmonės objektas</small></div></div>
+  <div class="archive-content"><p class="mono">TIKRI ĮMONĖS ARCHYVO ĮRAŠAI</p><h2 id="archive-title">Projektai<br>ir patirtis.</h2><p>Peržiūrėkite originalius ES BALTIC projektų įrašus. Pateikiame nuorodas į viešą įmonės katalogą.</p>
+    <div class="archive-links">
+      <a href="https://esbaltic.lt/projektai/daugiabucio-renovacija-2/" target="_blank" rel="noopener noreferrer"><span>01</span><div><strong>Daugiabučio renovacija</strong><small>Vilnius · 2010 · pastolių pardavimas</small></div><b aria-hidden="true">↗</b><span class="sr-only">(atsidaro naujame lange)</span></a>
+      <a href="https://esbaltic.lt/projektai/darzelio-renovacija/" target="_blank" rel="noopener noreferrer"><span>02</span><div><strong>Darželio renovacija</strong><small>Vilnius · 2008 · pastolių nuoma</small></div><b aria-hidden="true">↗</b><span class="sr-only">(atsidaro naujame lange)</span></a>
+      <a href="https://esbaltic.lt/projektai/individualaus-kotedzo-statyba/" target="_blank" rel="noopener noreferrer"><span>03</span><div><strong>Individualaus kotedžo statyba</strong><small>Originalus projekto įrašas</small></div><b aria-hidden="true">↗</b><span class="sr-only">(atsidaro naujame lange)</span></a>
+    </div>
+  </div>
+</section>
+<section class="quote" id="uzklausa" aria-labelledby="quote-title">
+  <div class="quote-copy"><span class="section-kicker"><span>03 / PROJEKTO UŽKLAUSA</span></span><h2 id="quote-title">Jūsų projektas.<br><em>Kitas žingsnis.</em></h2><p>Pasirinkite paslaugą, įrangą ir numatomą laikotarpį. Ši demonstracija parengia santrauką, bet nieko niekur nesiunčia.</p><div class="quote-policy"><span>◉</span><div><strong>Jokių įsipareigojimų</strong><p>Kainos ir įrangos tinkamumas čia neskaičiuojami. Tikrą pasiūlymą rengia įmonės specialistai.</p></div></div><a href="https://pastoliai.eu/" target="_blank" rel="noopener noreferrer" class="plainlink">Dabartinė įmonės svetainė <span aria-hidden="true">↗</span><span class="sr-only"> (atsidaro naujame lange)</span></a></div>
+  <div class="quote-box">
+    <div class="quote-top"><span>JŪSŲ PASIRINKIMAS</span><span>DEMO · 02</span></div>
+    <fieldset><legend>01 / Paslauga</legend><div class="choices"><label><input type="radio" name="service" value="Nuoma" checked><span>Nuoma</span></label><label><input type="radio" name="service" value="Pardavimas"><span>Pardavimas</span></label><label><input type="radio" name="service" value="Montavimas"><span>Montavimas</span></label></div></fieldset>
+    <label class="field" for="equipment">02 / Įrangos kategorija</label><select id="equipment"><option>Dar nežinau</option><option>Fasadiniai pastoliai</option><option>Moduliniai pastoliai</option><option>Mobilūs bokšteliai</option><option>Klojiniai</option><option>Universalios dalys</option></select>
+    <label class="field" for="duration">03 / Numatomas laikotarpis</label><select id="duration"><option>Dar tik planuoju</option><option>Artimiausios 2 savaitės</option><option>Šį mėnesį</option><option>Vėliau</option></select>
+    <p class="combination-note">Ar toks paslaugos ir įrangos derinys galimas, patvirtins specialistas.</p><button class="button primary full" id="preview" type="button" disabled>Peržiūrėti santrauką <span aria-hidden="true">↗</span></button>
+    <noscript><p>Santraukos funkcijai reikia JavaScript. Duomenys niekur nesiunčiami.</p></noscript>
+    <section class="summary" id="summary" tabindex="-1" hidden aria-labelledby="summary-title"><h3 id="summary-title">Užklausos santrauka</h3><dl><div><dt>Paslauga</dt><dd id="out-service"></dd></div><div><dt>Įranga</dt><dd id="out-equipment"></dd></div><div><dt>Laikotarpis</dt><dd id="out-duration"></dd></div></dl><p>Demonstracija. Užklausa nebuvo išsiųsta.</p><button id="edit" type="button">Redaguoti pasirinkimą</button><a id="return-3d" href="#turai" hidden>Peržiūrėti savo pasirinkimą 3D erdvėje ↑</a></section>
+    <p class="privacy-note">Demonstracija neprašo asmens duomenų, nenaudoja slapukų ir nesiunčia užsakymų.</p>
+  </div>
+</section>
+</main>
+<footer><div><a class="wordmark" href="#main"><span>PASTOLIAI<span class="brand-period">.</span><small>STUDIO 02 / DEMO</small></span></a><p>Neoficialus interaktyvus dizaino prototipas. Ne prekybos svetainė, ne techninė dokumentacija, ne tikra objekto panorama.</p></div><div class="footer-links"><a href="https://pastoliai.eu/" target="_blank" rel="noopener noreferrer">pastoliai.eu ↗<span class="sr-only"> (atsidaro naujame lange)</span></a><a href="https://esbaltic.lt/" target="_blank" rel="noopener noreferrer">esbaltic.lt ↗<span class="sr-only"> (atsidaro naujame lange)</span></a><a href="../">Pirmoji koncepcija ↗</a></div><a class="back-top" href="#main">Į viršų ↑</a></footer>
+</body>
+</html>
